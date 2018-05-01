@@ -1,5 +1,3 @@
-Welcome to the clest wiki!
-
 Project's cornerstone
 
 - free and open source software
